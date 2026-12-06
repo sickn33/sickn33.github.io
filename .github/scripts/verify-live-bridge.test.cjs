@@ -65,3 +65,20 @@ test('continuous 429 is capped at four attempts', async () => {
   assert.equal(run.calls(), 4);
   assert.deepEqual(run.delays, [750, 1500, 3000]);
 });
+
+test('paces concurrent live requests before sending them', async () => {
+  let clock = 0;
+  const starts = [];
+  const fetch = createRetryingFetch({
+    fetchImpl: async () => {
+      starts.push(clock);
+      return new Response('body');
+    },
+    wait: async delay => { clock += delay; },
+    monotonicNow: () => clock,
+    requestIntervalMs: 35,
+  });
+
+  await Promise.all([fetch(url), fetch(url), fetch(url)]);
+  assert.deepEqual(starts, [0, 35, 70]);
+});
