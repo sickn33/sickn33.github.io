@@ -197,6 +197,9 @@ jobs:
           echo "Protected sync PR did not merge after auto-merge was enabled" >&2
           exit 1
 
+      - name: Preserve the audit runner from the workflow checkout
+        run: cp legacy/.github/scripts/verify-live-bridge.cjs "$RUNNER_TEMP/verify-live-bridge.cjs"
+
       - name: Ensure the current main commit is published by Pages
         id: pages
         env:
@@ -235,11 +238,5 @@ jobs:
           mode="$REQUESTED_MODE"
           if test "${{ github.event_name }}" = "schedule" && test "$(date -u +%u)" = "1" && test "$(date -u +%H)" = "00"; then mode="all"; fi
           node source/tools/scripts/verify-pages-redirect-bridge.js --deployment-root legacy
-          for attempt in {1..25}; do
-            if node source/tools/scripts/verify-pages-redirect-bridge.js \
-              --deployment-root legacy \
-              --live-root https://sickn33.github.io/ \
-              --live-mode "$mode"; then exit 0; fi
-            sleep 30
-          done
-          exit 1
+          node "$RUNNER_TEMP/verify-live-bridge.cjs" \
+            source/tools/scripts/verify-pages-redirect-bridge.js legacy "$mode"
