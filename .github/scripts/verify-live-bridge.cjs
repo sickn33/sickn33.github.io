@@ -86,8 +86,20 @@ function createRetryingFetch({
   };
 }
 
+function selectLiveMode(requestedMode, env, now = new Date()) {
+  if (requestedMode === 'all' || requestedMode === 'sample') return requestedMode;
+  if (requestedMode !== 'auto') throw new Error(`Invalid live verification mode: ${requestedMode}`);
+
+  const weeklyAudit = env.EVENT_NAME === 'schedule' && now.getUTCDay() === 1 && now.getUTCHours() === 0;
+  const unchanged = env.DRIFT_OUTCOME === 'success' && !env.HAD_SYNC_PR
+    && env.BASE_SHA && env.BASE_SHA === env.PUBLISHED_SHA;
+  return unchanged && !weeklyAudit ? 'sample' : 'all';
+}
+
 async function main() {
-  const [verifier, deploymentRoot, liveMode] = process.argv.slice(2);
+  const [verifier, deploymentRoot, requestedMode] = process.argv.slice(2);
+  const liveMode = selectLiveMode(requestedMode, process.env);
+  console.log(`Live redirect verification mode: ${liveMode}`);
   const { verifyLiveDeployment } = require(path.resolve(verifier));
   const result = await verifyLiveDeployment({
     deploymentRoot,
@@ -107,4 +119,4 @@ if (require.main === module) {
   });
 }
 
-module.exports = { createRetryingFetch, retryAfterMs };
+module.exports = { createRetryingFetch, retryAfterMs, selectLiveMode };
