@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       live_mode:
-        description: "Live verification depth"
+        description: "Live verification depth (unchanged deployments use a sample)"
         required: true
         default: sample
         type: choice
@@ -233,10 +233,22 @@ jobs:
 
       - name: Verify protected files and live redirect surfaces
         env:
-          REQUESTED_MODE: ${{ inputs.live_mode || 'sample' }}
+          DRIFT_OUTCOME: ${{ steps.drift.outcome }}
+          HAD_SYNC_PR: ${{ steps.sync_pr.outputs.pull-request-number }}
+          BASE_SHA: ${{ steps.target.outputs.base_sha }}
+          PUBLISHED_SHA: ${{ steps.pages.outputs.main_sha }}
+          EVENT_NAME: ${{ github.event_name }}
         run: |
-          mode="$REQUESTED_MODE"
-          if test "${{ github.event_name }}" = "schedule" && test "$(date -u +%u)" = "1" && test "$(date -u +%H)" = "00"; then mode="all"; fi
+          # Keep the dispatch input compatible with release_finalize.cjs.
+          # Only an unchanged, verified deployment qualifies for the sample.
+          mode=all
+          if test "$DRIFT_OUTCOME" = "success" && test -z "$HAD_SYNC_PR" && test -n "$BASE_SHA" && test "$BASE_SHA" = "$PUBLISHED_SHA"; then
+            mode=sample
+          fi
+          if test "$EVENT_NAME" = "schedule" && test "$(date -u +%u)" = "1" && test "$(date -u +%H)" = "00"; then
+            mode=all
+          fi
+          echo "Live redirect verification mode: $mode"
           node source/tools/scripts/verify-pages-redirect-bridge.js --deployment-root legacy
           node "$RUNNER_TEMP/verify-live-bridge.cjs" \
             source/tools/scripts/verify-pages-redirect-bridge.js legacy "$mode"
