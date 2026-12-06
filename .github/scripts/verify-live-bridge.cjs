@@ -7,6 +7,7 @@ const REQUEST_TIMEOUT_MS = 15_000;
 const RETRY_BUDGET_MS = 60_000;
 const MAX_ATTEMPTS = 4;
 const INITIAL_BACKOFF_MS = 1_000;
+const LIVE_REQUEST_INTERVAL_MS = 35;
 
 function retryAfterMs(value, now) {
   if (!value) return 0;
@@ -20,14 +21,32 @@ function createRetryingFetch({
   wait = sleep,
   random = Math.random,
   now = Date.now,
+  monotonicNow = () => performance.now(),
   report = console.error,
+  requestIntervalMs = 0,
 } = {}) {
   // All probes share this budget, including the concurrent redirect checks.
   let remainingMs = RETRY_BUDGET_MS;
   let terminalError;
+  let nextRequest = Promise.resolve();
+  let lastRequestAt = -Infinity;
+
+  function admitRequest() {
+    const admission = nextRequest.then(async () => {
+      if (terminalError) throw terminalError;
+      const delay = Math.ceil(lastRequestAt + requestIntervalMs - monotonicNow());
+      if (delay > 0) await wait(delay);
+      if (terminalError) throw terminalError;
+      lastRequestAt = monotonicNow();
+    });
+    nextRequest = admission.catch(() => {});
+    return admission;
+  }
+
   return async (url, options) => {
     for (let attempt = 1; ; attempt += 1) {
       if (terminalError) throw terminalError;
+      if (requestIntervalMs > 0) await admitRequest();
       let response;
       let failure;
       try {
@@ -76,7 +95,7 @@ async function main() {
     liveMode,
     attempts: 1,
     timeoutMs: REQUEST_TIMEOUT_MS,
-    fetchImpl: createRetryingFetch(),
+    fetchImpl: createRetryingFetch({ requestIntervalMs: LIVE_REQUEST_INTERVAL_MS }),
   });
   console.log(`Verified ${result.checked_redirects}/${result.route_count} live redirect pairs`);
 }
