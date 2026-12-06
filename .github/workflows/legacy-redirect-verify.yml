@@ -60,6 +60,9 @@ jobs:
         with:
           node-version: 24
 
+      - name: Test live verification policy
+        run: node --test legacy/.github/scripts/verify-live-bridge.test.cjs
+
       - name: Install canonical catalog verifier dependencies
         working-directory: source
         run: npm ci --ignore-scripts --audit=false
