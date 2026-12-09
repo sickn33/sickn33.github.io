@@ -8,21 +8,23 @@
   <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/accessible-list-reordering/</loc></url>
   <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/acp-feed-lint/</loc></url>
   <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/agent-storefront-lint/</loc></url>
+  <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/agentschat-bots/</loc></url>
   <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/agentsvc/</loc></url>
-  <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/ai-text-check/</loc></url>
-  <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/ai-video-pricing/</loc></url>
   <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/android-apk-split-signing-consistency-audit/</loc></url>
   <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/android-app-link-association-audit/</loc></url>
   <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/android-split-install-coverage-audit/</loc></url>
-  <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/ast-grep-codemods/</loc></url>
+  <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/appstream-desktop-launchable-audit/</loc></url>
   <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/asyncapi-v3-operation-contract-testing/</loc></url>
-  <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/avro-schema-evolution-audit/</loc></url>
-  <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/axum-development/</loc></url>
-  <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/biome-toolchain/</loc></url>
+  <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/bagit-declaration-encoding-audit/</loc></url>
+  <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/bagit-fetch-completeness-review/</loc></url>
+  <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/bagit-payload-fixity-verification/</loc></url>
+  <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/bagit-payload-manifest-coverage-audit/</loc></url>
+  <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/bagit-payload-oxum-audit/</loc></url>
+  <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/bagit-tagmanifest-coverage-audit/</loc></url>
+  <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/chatcut-video-editor/</loc></url>
   <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/chord-market-calendar/</loc></url>
   <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/chord-token-holders/</loc></url>
   <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/chord-token-safety-check/</loc></url>
-  <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/cinetic/</loc></url>
   <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/city2graph/</loc></url>
   <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/cmake-install-relocatability-testing/</loc></url>
   <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/component-canvas/</loc></url>
@@ -32,23 +34,32 @@
   <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/csvw-metadata-contract-testing/</loc></url>
   <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/date-input-calendar-values/</loc></url>
   <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/deja-handoff/</loc></url>
-  <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/design-token-alias-validation/</loc></url>
+  <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/design-research-check/</loc></url>
   <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/device-frames/</loc></url>
-  <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/dotlottie-bundle-validation/</loc></url>
-  <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/duckdb-analytics/</loc></url>
-  <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/edgrapi/</loc></url>
   <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/elf-runpath-dependency-resolution-testing/</loc></url>
   <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/email-crm-contact-scorer/</loc></url>
   <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/email-deliverability-gate/</loc></url>
-  <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/epistemic-claim-hygiene/</loc></url>
-  <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/epub-accessibility-audit/</loc></url>
+  <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/eu-uk-gmp-inspection-readiness/</loc></url>
+  <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/experimental-thesis-supreme/</loc></url>
   <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/extract-taste/</loc></url>
-  <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/fda-483-readiness/</loc></url>
+  <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/face-search/</loc></url>
+  <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/ffmpeg-lufs-voiceover-mastering/</loc></url>
   <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/file-write-crash-testing/</loc></url>
   <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/filming-software/</loc></url>
   <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/finite-batch-job/</loc></url>
-  <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/geoparquet-metadata-validation/</loc></url>
-  <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/geospatial-python/</loc></url>
+  <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/flatpak-exported-desktop-artifact-audit/</loc></url>
+  <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/flatpak-sandbox-permission-delta-review/</loc></url>
+  <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/floo/</loc></url>
+  <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/geopackage-contents-table-link-audit/</loc></url>
+  <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/geopackage-extension-registration-audit/</loc></url>
+  <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/geopackage-feature-geometry-registration-audit/</loc></url>
+  <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/geopackage-geometry-envelope-audit/</loc></url>
+  <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/geopackage-header-conformance-audit/</loc></url>
+  <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/geopackage-related-tables-mapping-audit/</loc></url>
+  <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/geopackage-rtree-id-envelope-audit/</loc></url>
+  <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/geopackage-srs-catalog-audit/</loc></url>
+  <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/geopackage-tile-coordinate-range-audit/</loc></url>
+  <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/geopackage-tile-matrix-set-extent-audit/</loc></url>
   <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/git-archive-attribute-verification/</loc></url>
   <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/git-brief/</loc></url>
   <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/git-lfs-pointer-payload-audit/</loc></url>
@@ -74,41 +85,47 @@
   <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/http-cache-age-calculation-audit/</loc></url>
   <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/http-content-digest-verification/</loc></url>
   <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/http-precondition-order-testing/</loc></url>
-  <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/http-range-response-testing/</loc></url>
   <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/http-vary-variant-selection-testing/</loc></url>
-  <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/icalendar-recurrence-audit/</loc></url>
-  <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/iceberg-snapshot-maintenance-review/</loc></url>
-  <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/image-ocr/</loc></url>
   <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/ime-composition-form-testing/</loc></url>
   <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/improve-ui/</loc></url>
   <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/inline-svg-fragment-ids/</loc></url>
-  <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/korean-text-qa/</loc></url>
-  <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/kubernetes-crd-storage-version-audit/</loc></url>
   <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/kubernetes-endpointslice-readiness-audit/</loc></url>
   <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/kubernetes-node-drain-inventory-review/</loc></url>
   <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/kubernetes-pdb-eviction-feasibility-review/</loc></url>
   <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/llm-api-purity-check/</loc></url>
+  <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/luci/</loc></url>
+  <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/lusor-phone/</loc></url>
   <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/mcp-config-guard/</loc></url>
   <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/mcp-registry-lint/</loc></url>
   <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/mcp-wire-check/</loc></url>
   <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/messageformat2-variable-contract-testing/</loc></url>
   <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/mimikflow-hot-leads-rundown/</loc></url>
+  <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/movekit/</loc></url>
   <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/mqtt5-session-recovery-testing/</loc></url>
   <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/multi-layer-seo-governance/</loc></url>
-  <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/netcdf-cf-time-audit/</loc></url>
-  <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/npm-package-exports-audit/</loc></url>
-  <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/oci-image-platform-audit/</loc></url>
-  <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/onnx-opset-compatibility-audit/</loc></url>
+  <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/ocfl-inventory-content-manifest-audit/</loc></url>
+  <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/ocfl-inventory-sidecar-fixity-verification/</loc></url>
+  <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/ocfl-inventory-version-lineage-audit/</loc></url>
+  <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/ocfl-object-root-declaration-audit/</loc></url>
   <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/opentimelineio-edit-range-audit/</loc></url>
+  <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/opentype-avar-segment-map-validation/</loc></url>
+  <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/opentype-composite-glyph-reference-audit/</loc></url>
+  <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/opentype-fvar-axis-instance-validation/</loc></url>
+  <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/opentype-gvar-axis-coverage-audit/</loc></url>
+  <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/opentype-hmtx-metric-coverage-audit/</loc></url>
+  <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/opentype-loca-glyph-offset-audit/</loc></url>
+  <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/opentype-name-platform-record-audit/</loc></url>
+  <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/opentype-sfnt-table-checksum-audit/</loc></url>
+  <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/opentype-sfnt-table-directory-audit/</loc></url>
+  <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/opentype-stat-axis-label-coverage/</loc></url>
   <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/optimize-react/</loc></url>
+  <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/osint-recon-opsec/</loc></url>
+  <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/outlier-research/</loc></url>
   <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/photographing-software/</loc></url>
   <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/pinnfeed-pinnacle-odds/</loc></url>
   <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/pkg-config-static-link-closure-testing/</loc></url>
   <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/post-quantum-crypto-audit/</loc></url>
   <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/post-quantum-crypto-research/</loc></url>
-  <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/prometheus-alert-rule-testing/</loc></url>
-  <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/property-based-testing/</loc></url>
-  <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/pyarrow-parquet-datasets/</loc></url>
   <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/pyiceberg-schema-field-identity/</loc></url>
   <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/python-argparse-forwarded-options/</loc></url>
   <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/python-csv-newline-preservation/</loc></url>
@@ -116,14 +133,12 @@
   <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/python-subprocess-pipe-capture/</loc></url>
   <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/python-zip-resource-lifetimes/</loc></url>
   <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/react-doctor-verified-cleanup/</loc></url>
-  <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/research-dataset-discovery/</loc></url>
   <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/responsive-table-scroll-boundaries/</loc></url>
   <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/rust-arc-swap-snapshot-reads/</loc></url>
   <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/rust-binary-record-byte-order/</loc></url>
   <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/rust-bufread-bounded-records/</loc></url>
   <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/rust-bufwriter-finalization/</loc></url>
   <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/rust-c-ffi-struct-layout-testing/</loc></url>
-  <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/rust-cargo-feature-unification/</loc></url>
   <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/rust-cargo-package-verification/</loc></url>
   <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/rust-cargo-patch-resolution/</loc></url>
   <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/rust-child-stdin-eof/</loc></url>
@@ -134,8 +149,6 @@
   <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/rust-file-lock-lifetime/</loc></url>
   <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/rust-flate2-gzip-members/</loc></url>
   <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/rust-globset-path-separators/</loc></url>
-  <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/rust-loom-atomic-publication/</loc></url>
-  <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/rust-migration/</loc></url>
   <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/rust-ndarray-row-major-output/</loc></url>
   <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/rust-petgraph-node-index-lifetimes/</loc></url>
   <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/rust-rayon-par-bridge-order/</loc></url>
@@ -143,46 +156,33 @@
   <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/rust-roxmltree-expanded-names/</loc></url>
   <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/rust-semver-prerelease-selection/</loc></url>
   <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/rust-serde-field-alias-conflicts/</loc></url>
-  <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/rust-serde-partial-updates/</loc></url>
   <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/rust-slice-duplicate-key-ranges/</loc></url>
-  <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/rust-sqlx-migration-checksums/</loc></url>
   <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/rust-sqlx-nullable-scalar-lookups/</loc></url>
-  <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/rust-tokio-cancellation-safe-io/</loc></url>
   <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/rust-tokio-child-timeout-cleanup/</loc></url>
-  <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/rust-tower-service-readiness/</loc></url>
-  <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/rust-tracing-async-spans/</loc></url>
-  <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/rust-tree-sitter-queries/</loc></url>
   <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/rust-utf8-incremental-decoding/</loc></url>
-  <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/rust-vectored-short-writes/</loc></url>
-  <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/rust-yrs-shared-map-identity/</loc></url>
-  <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/s3-multipart-checksum-audit/</loc></url>
-  <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/s3-multipart-completion-manifest-audit/</loc></url>
-  <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/safari-extension-expert/</loc></url>
+  <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/sales-profit-health-audit/</loc></url>
   <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/session-reels/</loc></url>
-  <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/shacl-core-validation-regression-testing/</loc></url>
-  <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/socialmediascraper-request-planning/</loc></url>
-  <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/sqlalchemy-alembic/</loc></url>
-  <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/sqlite-development/</loc></url>
-  <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/sqlx-sqlite-transactions/</loc></url>
-  <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/sse-reconnect-replay-testing/</loc></url>
-  <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/stac-catalog-validation/</loc></url>
   <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/stripe-supabase-billing-guard/</loc></url>
-  <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/tapline-search-api/</loc></url>
-  <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/terraform-provider-lock-platform-audit/</loc></url>
+  <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/structmint-automation/</loc></url>
+  <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/taskade-automation/</loc></url>
   <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/tivrin-job-search/</loc></url>
-  <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/tus-upload-offset-recovery-testing/</loc></url>
   <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/typescript-isolated-declaration-exports/</loc></url>
-  <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/unicode-grapheme-limit-testing/</loc></url>
   <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/vietqr-emv-offline/</loc></url>
-  <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/wasm-component-wit-compatibility/</loc></url>
   <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/wasp-add-feature/</loc></url>
   <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/webmcp-lint/</loc></url>
+  <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/webrouter-browser/</loc></url>
   <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/x402-bazaar-check/</loc></url>
   <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/x402-cors-and-tags-check/</loc></url>
   <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/x402-wire-watch/</loc></url>
   <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/xbox-codemode/</loc></url>
+  <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/xdg-autostart-entry-selection-audit/</loc></url>
+  <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/xdg-dbus-activation-identity-audit/</loc></url>
+  <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/xdg-desktop-entry-exec-contract-audit/</loc></url>
+  <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/xdg-desktop-entry-localized-key-resolution-testing/</loc></url>
+  <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/xdg-desktop-id-precedence-testing/</loc></url>
+  <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/xdg-icon-theme-fallback-testing/</loc></url>
+  <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/xdg-mime-default-handler-resolution-testing/</loc></url>
   <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/xlsx-formula-cache-verification/</loc></url>
-  <url><loc>https://sickn33.github.io/antigravity-awesome-skills/skill/zip-filename-encoding-audit/</loc></url>
   <url><loc>https://sickn33.github.io/antigravity-awesome-skills/topics/antigravity-cli-skills/</loc></url>
   <url><loc>https://sickn33.github.io/antigravity-awesome-skills/topics/antigravity-plugins/</loc></url>
   <url><loc>https://sickn33.github.io/antigravity-awesome-skills/topics/github-ai-skills-repository/</loc></url>
