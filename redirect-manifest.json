@@ -3,13 +3,13 @@
   "source_repository": "https://github.com/sickn33/agentic-awesome-skills",
   "deployment_scope": "separate GitHub Pages user-site subdirectory",
   "not_for_current_project_pages": true,
-  "source_sitemap_sha256": "cc29ed544da5c86a8a957ad542b87e0eb906f8cb546a4f41643bd41728edb6ac",
-  "source_skills_index_sha256": "bf7642b1e1e359c7704e1bde0ab70de8ca80dbab2692c58448ad852eaf29a5bd",
+  "source_sitemap_sha256": "e73136c1cab49409caf1725108a622b3a54e503730efa66ed26a40c3d529290d",
+  "source_skills_index_sha256": "a9abd819745cd43a5739ebbcf5538889769794b6b49a72f6c314384ff9e868d0",
   "current_base": "https://aaskills.tech/",
   "legacy_base": "https://sickn33.github.io/antigravity-awesome-skills/",
   "source_sitemap_route_count": 188,
-  "current_skill_route_count": 3412,
-  "route_count": 3420,
+  "current_skill_route_count": 3434,
+  "route_count": 3442,
   "legacy_sitemap_route_count": 188,
   "legacy_sitemap_policy": "curated current sitemap routes only",
   "legacy_sitemap": "antigravity-awesome-skills/sitemap.xml",
@@ -104,6 +104,11 @@
       "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/a4a/",
       "to": "https://aaskills.tech/skill/a4a/",
       "output_file": "antigravity-awesome-skills/skill/a4a/index.html"
+    },
+    {
+      "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/a7s-analytics/",
+      "to": "https://aaskills.tech/skill/a7s-analytics/",
+      "output_file": "antigravity-awesome-skills/skill/a7s-analytics/index.html"
     },
     {
       "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/aas-compose-stack/",
@@ -989,6 +994,11 @@
       "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/antigravity-workflows/",
       "to": "https://aaskills.tech/skill/antigravity-workflows/",
       "output_file": "antigravity-awesome-skills/skill/antigravity-workflows/index.html"
+    },
+    {
+      "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/antislop-prose-supreme/",
+      "to": "https://aaskills.tech/skill/antislop-prose-supreme/",
+      "output_file": "antigravity-awesome-skills/skill/antislop-prose-supreme/index.html"
     },
     {
       "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/anywrite/",
@@ -3321,6 +3331,11 @@
       "output_file": "antigravity-awesome-skills/skill/cc-skill-strategic-compact/index.html"
     },
     {
+      "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/ccc/",
+      "to": "https://aaskills.tech/skill/ccc/",
+      "output_file": "antigravity-awesome-skills/skill/ccc/index.html"
+    },
+    {
       "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/cdk-patterns/",
       "to": "https://aaskills.tech/skill/cdk-patterns/",
       "output_file": "antigravity-awesome-skills/skill/cdk-patterns/index.html"
@@ -3561,6 +3576,11 @@
       "output_file": "antigravity-awesome-skills/skill/clean-code/index.html"
     },
     {
+      "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/clearstream-sec-edgar-xbrl/",
+      "to": "https://aaskills.tech/skill/clearstream-sec-edgar-xbrl/",
+      "output_file": "antigravity-awesome-skills/skill/clearstream-sec-edgar-xbrl/index.html"
+    },
+    {
       "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/clerk-auth/",
       "to": "https://aaskills.tech/skill/clerk-auth/",
       "output_file": "antigravity-awesome-skills/skill/clerk-auth/index.html"
@@ -3699,6 +3719,11 @@
       "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/cockney/",
       "to": "https://aaskills.tech/skill/cockney/",
       "output_file": "antigravity-awesome-skills/skill/cockney/index.html"
+    },
+    {
+      "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/cocomem/",
+      "to": "https://aaskills.tech/skill/cocomem/",
+      "output_file": "antigravity-awesome-skills/skill/cocomem/index.html"
     },
     {
       "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/coda-automation/",
@@ -3984,6 +4009,11 @@
       "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/competitor-tracking/",
       "to": "https://aaskills.tech/skill/competitor-tracking/",
       "output_file": "antigravity-awesome-skills/skill/competitor-tracking/index.html"
+    },
+    {
+      "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/compilative-thesis-supreme/",
+      "to": "https://aaskills.tech/skill/compilative-thesis-supreme/",
+      "output_file": "antigravity-awesome-skills/skill/compilative-thesis-supreme/index.html"
     },
     {
       "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/compile-knowledge/",
@@ -4879,6 +4909,11 @@
       "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/deja-history/",
       "to": "https://aaskills.tech/skill/deja-history/",
       "output_file": "antigravity-awesome-skills/skill/deja-history/index.html"
+    },
+    {
+      "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/deja-reflect/",
+      "to": "https://aaskills.tech/skill/deja-reflect/",
+      "output_file": "antigravity-awesome-skills/skill/deja-reflect/index.html"
     },
     {
       "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/delegate-setup/",
@@ -6196,6 +6231,11 @@
       "output_file": "antigravity-awesome-skills/skill/fastapi-templates/index.html"
     },
     {
+      "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/faster-whisper-karaoke-silence-cutter/",
+      "to": "https://aaskills.tech/skill/faster-whisper-karaoke-silence-cutter/",
+      "output_file": "antigravity-awesome-skills/skill/faster-whisper-karaoke-silence-cutter/index.html"
+    },
+    {
       "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/favicon/",
       "to": "https://aaskills.tech/skill/favicon/",
       "output_file": "antigravity-awesome-skills/skill/favicon/index.html"
@@ -6204,6 +6244,11 @@
       "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/fda-483-readiness/",
       "to": "https://aaskills.tech/skill/fda-483-readiness/",
       "output_file": "antigravity-awesome-skills/skill/fda-483-readiness/index.html"
+    },
+    {
+      "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/fda-crl-pai-cmc-readiness/",
+      "to": "https://aaskills.tech/skill/fda-crl-pai-cmc-readiness/",
+      "output_file": "antigravity-awesome-skills/skill/fda-crl-pai-cmc-readiness/index.html"
     },
     {
       "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/fda-food-safety-auditor/",
@@ -7496,6 +7541,11 @@
       "output_file": "antigravity-awesome-skills/skill/guest-posting-opportunity-finder/index.html"
     },
     {
+      "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/gxp-validation-csa/",
+      "to": "https://aaskills.tech/skill/gxp-validation-csa/",
+      "output_file": "antigravity-awesome-skills/skill/gxp-validation-csa/index.html"
+    },
+    {
       "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/handoff/",
       "to": "https://aaskills.tech/skill/handoff/",
       "output_file": "antigravity-awesome-skills/skill/handoff/index.html"
@@ -7584,6 +7634,11 @@
       "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/helpdesk-automation/",
       "to": "https://aaskills.tech/skill/helpdesk-automation/",
       "output_file": "antigravity-awesome-skills/skill/helpdesk-automation/index.html"
+    },
+    {
+      "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/hermes-blind/",
+      "to": "https://aaskills.tech/skill/hermes-blind/",
+      "output_file": "antigravity-awesome-skills/skill/hermes-blind/index.html"
     },
     {
       "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/hf-cli/",
@@ -9296,6 +9351,11 @@
       "output_file": "antigravity-awesome-skills/skill/linux-troubleshooting/index.html"
     },
     {
+      "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/little-canary/",
+      "to": "https://aaskills.tech/skill/little-canary/",
+      "output_file": "antigravity-awesome-skills/skill/little-canary/index.html"
+    },
+    {
       "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/liuguang-banlan-ui/",
       "to": "https://aaskills.tech/skill/liuguang-banlan-ui/",
       "output_file": "antigravity-awesome-skills/skill/liuguang-banlan-ui/index.html"
@@ -9624,6 +9684,11 @@
       "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/mac-api-connection-diagnostics/",
       "to": "https://aaskills.tech/skill/mac-api-connection-diagnostics/",
       "output_file": "antigravity-awesome-skills/skill/mac-api-connection-diagnostics/index.html"
+    },
+    {
+      "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/mac-maintenance/",
+      "to": "https://aaskills.tech/skill/mac-maintenance/",
+      "output_file": "antigravity-awesome-skills/skill/mac-maintenance/index.html"
     },
     {
       "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/mac-mini-llm-lab/",
@@ -12791,6 +12856,11 @@
       "output_file": "antigravity-awesome-skills/skill/redteam-report-template/index.html"
     },
     {
+      "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/reelcue/",
+      "to": "https://aaskills.tech/skill/reelcue/",
+      "output_file": "antigravity-awesome-skills/skill/reelcue/index.html"
+    },
+    {
       "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/reference-builder/",
       "to": "https://aaskills.tech/skill/reference-builder/",
       "output_file": "antigravity-awesome-skills/skill/reference-builder/index.html"
@@ -13281,6 +13351,11 @@
       "output_file": "antigravity-awesome-skills/skill/rust-sqlx-nullable-scalar-lookups/index.html"
     },
     {
+      "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/rust-tokio-broadcast-lag/",
+      "to": "https://aaskills.tech/skill/rust-tokio-broadcast-lag/",
+      "output_file": "antigravity-awesome-skills/skill/rust-tokio-broadcast-lag/index.html"
+    },
+    {
       "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/rust-tokio-cancellation-safe-io/",
       "to": "https://aaskills.tech/skill/rust-tokio-cancellation-safe-io/",
       "output_file": "antigravity-awesome-skills/skill/rust-tokio-cancellation-safe-io/index.html"
@@ -13289,6 +13364,26 @@
       "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/rust-tokio-child-timeout-cleanup/",
       "to": "https://aaskills.tech/skill/rust-tokio-child-timeout-cleanup/",
       "output_file": "antigravity-awesome-skills/skill/rust-tokio-child-timeout-cleanup/index.html"
+    },
+    {
+      "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/rust-tokio-interval-missed-ticks/",
+      "to": "https://aaskills.tech/skill/rust-tokio-interval-missed-ticks/",
+      "output_file": "antigravity-awesome-skills/skill/rust-tokio-interval-missed-ticks/index.html"
+    },
+    {
+      "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/rust-tokio-mpsc-send-cancellation/",
+      "to": "https://aaskills.tech/skill/rust-tokio-mpsc-send-cancellation/",
+      "output_file": "antigravity-awesome-skills/skill/rust-tokio-mpsc-send-cancellation/index.html"
+    },
+    {
+      "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/rust-tokio-notify-waiter-registration/",
+      "to": "https://aaskills.tech/skill/rust-tokio-notify-waiter-registration/",
+      "output_file": "antigravity-awesome-skills/skill/rust-tokio-notify-waiter-registration/index.html"
+    },
+    {
+      "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/rust-tokio-watch-updates/",
+      "to": "https://aaskills.tech/skill/rust-tokio-watch-updates/",
+      "output_file": "antigravity-awesome-skills/skill/rust-tokio-watch-updates/index.html"
     },
     {
       "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/rust-tower-service-readiness/",
@@ -16121,6 +16216,11 @@
       "output_file": "antigravity-awesome-skills/skill/vector-index-tuning/index.html"
     },
     {
+      "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/veida-image-studio/",
+      "to": "https://aaskills.tech/skill/veida-image-studio/",
+      "output_file": "antigravity-awesome-skills/skill/veida-image-studio/index.html"
+    },
+    {
       "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/veille-mcp/",
       "to": "https://aaskills.tech/skill/veille-mcp/",
       "output_file": "antigravity-awesome-skills/skill/veille-mcp/index.html"
@@ -16846,6 +16946,11 @@
       "output_file": "antigravity-awesome-skills/skill/writing-skills/index.html"
     },
     {
+      "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/x-apikey/",
+      "to": "https://aaskills.tech/skill/x-apikey/",
+      "output_file": "antigravity-awesome-skills/skill/x-apikey/index.html"
+    },
+    {
       "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/x-article-publisher-skill/",
       "to": "https://aaskills.tech/skill/x-article-publisher-skill/",
       "output_file": "antigravity-awesome-skills/skill/x-article-publisher-skill/index.html"
@@ -16984,6 +17089,11 @@
       "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/yield-intelligence/",
       "to": "https://aaskills.tech/skill/yield-intelligence/",
       "output_file": "antigravity-awesome-skills/skill/yield-intelligence/index.html"
+    },
+    {
+      "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/yir-media/",
+      "to": "https://aaskills.tech/skill/yir-media/",
+      "output_file": "antigravity-awesome-skills/skill/yir-media/index.html"
     },
     {
       "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/youtube-automation/",
