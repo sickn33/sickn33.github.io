@@ -3,13 +3,13 @@
   "source_repository": "https://github.com/sickn33/agentic-awesome-skills",
   "deployment_scope": "separate GitHub Pages user-site subdirectory",
   "not_for_current_project_pages": true,
-  "source_sitemap_sha256": "e73136c1cab49409caf1725108a622b3a54e503730efa66ed26a40c3d529290d",
-  "source_skills_index_sha256": "a9abd819745cd43a5739ebbcf5538889769794b6b49a72f6c314384ff9e868d0",
+  "source_sitemap_sha256": "e7b650169d0b6405c2b0f7bb95911d0151c9448b6d7524419184048124c6a209",
+  "source_skills_index_sha256": "b0e1a2389bfce509ffc5e6ce8530051852c83ff8c14bcc6ef579b437fd5bf18b",
   "current_base": "https://aaskills.tech/",
   "legacy_base": "https://sickn33.github.io/antigravity-awesome-skills/",
   "source_sitemap_route_count": 188,
-  "current_skill_route_count": 3434,
-  "route_count": 3442,
+  "current_skill_route_count": 3475,
+  "route_count": 3483,
   "legacy_sitemap_route_count": 188,
   "legacy_sitemap_policy": "curated current sitemap routes only",
   "legacy_sitemap": "antigravity-awesome-skills/sitemap.xml",
@@ -134,6 +134,11 @@
       "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/ab-testing/",
       "to": "https://aaskills.tech/skill/ab-testing/",
       "output_file": "antigravity-awesome-skills/skill/ab-testing/index.html"
+    },
+    {
+      "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/accept-session/",
+      "to": "https://aaskills.tech/skill/accept-session/",
+      "output_file": "antigravity-awesome-skills/skill/accept-session/index.html"
     },
     {
       "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/acceptance-orchestrator/",
@@ -4551,6 +4556,11 @@
       "output_file": "antigravity-awesome-skills/skill/customs-trade-compliance/index.html"
     },
     {
+      "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/cutline-drops/",
+      "to": "https://aaskills.tech/skill/cutline-drops/",
+      "output_file": "antigravity-awesome-skills/skill/cutline-drops/index.html"
+    },
+    {
       "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/cv-generator/",
       "to": "https://aaskills.tech/skill/cv-generator/",
       "output_file": "antigravity-awesome-skills/skill/cv-generator/index.html"
@@ -4599,6 +4609,11 @@
       "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/dark-mode/",
       "to": "https://aaskills.tech/skill/dark-mode/",
       "output_file": "antigravity-awesome-skills/skill/dark-mode/index.html"
+    },
+    {
+      "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/dark-money/",
+      "to": "https://aaskills.tech/skill/dark-money/",
+      "output_file": "antigravity-awesome-skills/skill/dark-money/index.html"
     },
     {
       "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/darkmoon-pentest/",
@@ -5121,6 +5136,11 @@
       "output_file": "antigravity-awesome-skills/skill/deterministic-design/index.html"
     },
     {
+      "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/dev-session/",
+      "to": "https://aaskills.tech/skill/dev-session/",
+      "output_file": "antigravity-awesome-skills/skill/dev-session/index.html"
+    },
+    {
       "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/dev-to-hashnode/",
       "to": "https://aaskills.tech/skill/dev-to-hashnode/",
       "output_file": "antigravity-awesome-skills/skill/dev-to-hashnode/index.html"
@@ -5506,6 +5526,11 @@
       "output_file": "antigravity-awesome-skills/skill/draw/index.html"
     },
     {
+      "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/drawio-diagrams/",
+      "to": "https://aaskills.tech/skill/drawio-diagrams/",
+      "output_file": "antigravity-awesome-skills/skill/drawio-diagrams/index.html"
+    },
+    {
       "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/drizzle-migration-conflict/",
       "to": "https://aaskills.tech/skill/drizzle-migration-conflict/",
       "output_file": "antigravity-awesome-skills/skill/drizzle-migration-conflict/index.html"
@@ -5539,6 +5564,11 @@
       "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/duckdb-analytics/",
       "to": "https://aaskills.tech/skill/duckdb-analytics/",
       "output_file": "antigravity-awesome-skills/skill/duckdb-analytics/index.html"
+    },
+    {
+      "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/duckdb-timestamptz-day-bounds/",
+      "to": "https://aaskills.tech/skill/duckdb-timestamptz-day-bounds/",
+      "output_file": "antigravity-awesome-skills/skill/duckdb-timestamptz-day-bounds/index.html"
     },
     {
       "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/duotone-design/",
@@ -5961,9 +5991,19 @@
       "output_file": "antigravity-awesome-skills/skill/etsy-shop-sales-history/index.html"
     },
     {
+      "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/eu-einvoicing-en16931-compliance/",
+      "to": "https://aaskills.tech/skill/eu-einvoicing-en16931-compliance/",
+      "output_file": "antigravity-awesome-skills/skill/eu-einvoicing-en16931-compliance/index.html"
+    },
+    {
       "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/eu-uk-gmp-inspection-readiness/",
       "to": "https://aaskills.tech/skill/eu-uk-gmp-inspection-readiness/",
       "output_file": "antigravity-awesome-skills/skill/eu-uk-gmp-inspection-readiness/index.html"
+    },
+    {
+      "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/eu-web-compliance/",
+      "to": "https://aaskills.tech/skill/eu-web-compliance/",
+      "output_file": "antigravity-awesome-skills/skill/eu-web-compliance/index.html"
     },
     {
       "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/evaluation/",
@@ -7471,6 +7511,11 @@
       "output_file": "antigravity-awesome-skills/skill/graphql/index.html"
     },
     {
+      "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/greatpages-landing-page/",
+      "to": "https://aaskills.tech/skill/greatpages-landing-page/",
+      "output_file": "antigravity-awesome-skills/skill/greatpages-landing-page/index.html"
+    },
+    {
       "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/gridpin-offline-geocoding/",
       "to": "https://aaskills.tech/skill/gridpin-offline-geocoding/",
       "output_file": "antigravity-awesome-skills/skill/gridpin-offline-geocoding/index.html"
@@ -7639,6 +7684,11 @@
       "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/hermes-blind/",
       "to": "https://aaskills.tech/skill/hermes-blind/",
       "output_file": "antigravity-awesome-skills/skill/hermes-blind/index.html"
+    },
+    {
+      "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/hermes-rubric-assessment-gate/",
+      "to": "https://aaskills.tech/skill/hermes-rubric-assessment-gate/",
+      "output_file": "antigravity-awesome-skills/skill/hermes-rubric-assessment-gate/index.html"
     },
     {
       "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/hf-cli/",
@@ -11861,6 +11911,11 @@
       "output_file": "antigravity-awesome-skills/skill/plan-ledger-tasks-yylo/index.html"
     },
     {
+      "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/plan-session/",
+      "to": "https://aaskills.tech/skill/plan-session/",
+      "output_file": "antigravity-awesome-skills/skill/plan-session/index.html"
+    },
+    {
       "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/plan-writing/",
       "to": "https://aaskills.tech/skill/plan-writing/",
       "output_file": "antigravity-awesome-skills/skill/plan-writing/index.html"
@@ -12524,6 +12579,16 @@
       "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/python-pro/",
       "to": "https://aaskills.tech/skill/python-pro/",
       "output_file": "antigravity-awesome-skills/skill/python-pro/index.html"
+    },
+    {
+      "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/python-sqlite-batch-returning/",
+      "to": "https://aaskills.tech/skill/python-sqlite-batch-returning/",
+      "output_file": "antigravity-awesome-skills/skill/python-sqlite-batch-returning/index.html"
+    },
+    {
+      "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/python-sqlite-transaction-control/",
+      "to": "https://aaskills.tech/skill/python-sqlite-transaction-control/",
+      "output_file": "antigravity-awesome-skills/skill/python-sqlite-transaction-control/index.html"
     },
     {
       "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/python-subprocess-pipe-capture/",
@@ -14151,6 +14216,11 @@
       "output_file": "antigravity-awesome-skills/skill/shader-programming-glsl/index.html"
     },
     {
+      "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/shapers-x402/",
+      "to": "https://aaskills.tech/skill/shapers-x402/",
+      "output_file": "antigravity-awesome-skills/skill/shapers-x402/index.html"
+    },
+    {
       "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/shark/",
       "to": "https://aaskills.tech/skill/shark/",
       "output_file": "antigravity-awesome-skills/skill/shark/index.html"
@@ -14641,6 +14711,11 @@
       "output_file": "antigravity-awesome-skills/skill/sql-pro/index.html"
     },
     {
+      "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/sql-running-totals-tied-order/",
+      "to": "https://aaskills.tech/skill/sql-running-totals-tied-order/",
+      "output_file": "antigravity-awesome-skills/skill/sql-running-totals-tied-order/index.html"
+    },
+    {
       "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/sql-sentinel/",
       "to": "https://aaskills.tech/skill/sql-sentinel/",
       "output_file": "antigravity-awesome-skills/skill/sql-sentinel/index.html"
@@ -14654,6 +14729,11 @@
       "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/sqlite-development/",
       "to": "https://aaskills.tech/skill/sqlite-development/",
       "output_file": "antigravity-awesome-skills/skill/sqlite-development/index.html"
+    },
+    {
+      "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/sqlite-versioned-write-conflicts/",
+      "to": "https://aaskills.tech/skill/sqlite-versioned-write-conflicts/",
+      "output_file": "antigravity-awesome-skills/skill/sqlite-versioned-write-conflicts/index.html"
     },
     {
       "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/sqlmap-database-pentesting/",
@@ -14946,9 +15026,24 @@
       "output_file": "antigravity-awesome-skills/skill/supply-chain-security/index.html"
     },
     {
+      "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/suprsonic-web-data/",
+      "to": "https://aaskills.tech/skill/suprsonic-web-data/",
+      "output_file": "antigravity-awesome-skills/skill/suprsonic-web-data/index.html"
+    },
+    {
+      "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/surfaceloom-verify/",
+      "to": "https://aaskills.tech/skill/surfaceloom-verify/",
+      "output_file": "antigravity-awesome-skills/skill/surfaceloom-verify/index.html"
+    },
+    {
       "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/survey-generator/",
       "to": "https://aaskills.tech/skill/survey-generator/",
       "output_file": "antigravity-awesome-skills/skill/survey-generator/index.html"
+    },
+    {
+      "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/suzhe-ui/",
+      "to": "https://aaskills.tech/skill/suzhe-ui/",
+      "output_file": "antigravity-awesome-skills/skill/suzhe-ui/index.html"
     },
     {
       "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/sveltekit/",
@@ -15109,6 +15204,11 @@
       "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/tapline-search-api/",
       "to": "https://aaskills.tech/skill/tapline-search-api/",
       "output_file": "antigravity-awesome-skills/skill/tapline-search-api/index.html"
+    },
+    {
+      "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/task-archive/",
+      "to": "https://aaskills.tech/skill/task-archive/",
+      "output_file": "antigravity-awesome-skills/skill/task-archive/index.html"
     },
     {
       "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/task-intelligence/",
@@ -15446,6 +15546,11 @@
       "output_file": "antigravity-awesome-skills/skill/threat-modeling/index.html"
     },
     {
+      "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/three-session-setup/",
+      "to": "https://aaskills.tech/skill/three-session-setup/",
+      "output_file": "antigravity-awesome-skills/skill/three-session-setup/index.html"
+    },
+    {
       "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/threejs-animation/",
       "to": "https://aaskills.tech/skill/threejs-animation/",
       "output_file": "antigravity-awesome-skills/skill/threejs-animation/index.html"
@@ -15636,6 +15741,11 @@
       "output_file": "antigravity-awesome-skills/skill/trading-ledger/index.html"
     },
     {
+      "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/trading-overfitting-dsr-validator/",
+      "to": "https://aaskills.tech/skill/trading-overfitting-dsr-validator/",
+      "output_file": "antigravity-awesome-skills/skill/trading-overfitting-dsr-validator/index.html"
+    },
+    {
       "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/traffic-potential-calculator/",
       "to": "https://aaskills.tech/skill/traffic-potential-calculator/",
       "output_file": "antigravity-awesome-skills/skill/traffic-potential-calculator/index.html"
@@ -15714,6 +15824,76 @@
       "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/trpc-fullstack/",
       "to": "https://aaskills.tech/skill/trpc-fullstack/",
       "output_file": "antigravity-awesome-skills/skill/trpc-fullstack/index.html"
+    },
+    {
+      "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/trtc-ai-oral-coach/",
+      "to": "https://aaskills.tech/skill/trtc-ai-oral-coach/",
+      "output_file": "antigravity-awesome-skills/skill/trtc-ai-oral-coach/index.html"
+    },
+    {
+      "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/trtc-ai-realtime-interpreter/",
+      "to": "https://aaskills.tech/skill/trtc-ai-realtime-interpreter/",
+      "output_file": "antigravity-awesome-skills/skill/trtc-ai-realtime-interpreter/index.html"
+    },
+    {
+      "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/trtc-ai-service/",
+      "to": "https://aaskills.tech/skill/trtc-ai-service/",
+      "output_file": "antigravity-awesome-skills/skill/trtc-ai-service/index.html"
+    },
+    {
+      "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/trtc-call/",
+      "to": "https://aaskills.tech/skill/trtc-call/",
+      "output_file": "antigravity-awesome-skills/skill/trtc-call/index.html"
+    },
+    {
+      "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/trtc-chat-android/",
+      "to": "https://aaskills.tech/skill/trtc-chat-android/",
+      "output_file": "antigravity-awesome-skills/skill/trtc-chat-android/index.html"
+    },
+    {
+      "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/trtc-chat-ios/",
+      "to": "https://aaskills.tech/skill/trtc-chat-ios/",
+      "output_file": "antigravity-awesome-skills/skill/trtc-chat-ios/index.html"
+    },
+    {
+      "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/trtc-chat-ohos/",
+      "to": "https://aaskills.tech/skill/trtc-chat-ohos/",
+      "output_file": "antigravity-awesome-skills/skill/trtc-chat-ohos/index.html"
+    },
+    {
+      "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/trtc-chat/",
+      "to": "https://aaskills.tech/skill/trtc-chat/",
+      "output_file": "antigravity-awesome-skills/skill/trtc-chat/index.html"
+    },
+    {
+      "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/trtc-conference/",
+      "to": "https://aaskills.tech/skill/trtc-conference/",
+      "output_file": "antigravity-awesome-skills/skill/trtc-conference/index.html"
+    },
+    {
+      "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/trtc-docs/",
+      "to": "https://aaskills.tech/skill/trtc-docs/",
+      "output_file": "antigravity-awesome-skills/skill/trtc-docs/index.html"
+    },
+    {
+      "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/trtc-push/",
+      "to": "https://aaskills.tech/skill/trtc-push/",
+      "output_file": "antigravity-awesome-skills/skill/trtc-push/index.html"
+    },
+    {
+      "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/trtc-sdk-log-analysis/",
+      "to": "https://aaskills.tech/skill/trtc-sdk-log-analysis/",
+      "output_file": "antigravity-awesome-skills/skill/trtc-sdk-log-analysis/index.html"
+    },
+    {
+      "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/trtc-voice-ai-starter/",
+      "to": "https://aaskills.tech/skill/trtc-voice-ai-starter/",
+      "output_file": "antigravity-awesome-skills/skill/trtc-voice-ai-starter/index.html"
+    },
+    {
+      "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/trtc/",
+      "to": "https://aaskills.tech/skill/trtc/",
+      "output_file": "antigravity-awesome-skills/skill/trtc/index.html"
     },
     {
       "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/trust-calibrator/",
@@ -16351,6 +16531,11 @@
       "output_file": "antigravity-awesome-skills/skill/vibrant-maximalism/index.html"
     },
     {
+      "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/video-annotator/",
+      "to": "https://aaskills.tech/skill/video-annotator/",
+      "output_file": "antigravity-awesome-skills/skill/video-annotator/index.html"
+    },
+    {
       "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/video-content-extractor/",
       "to": "https://aaskills.tech/skill/video-content-extractor/",
       "output_file": "antigravity-awesome-skills/skill/video-content-extractor/index.html"
@@ -16369,6 +16554,16 @@
       "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/videodb/",
       "to": "https://aaskills.tech/skill/videodb/",
       "output_file": "antigravity-awesome-skills/skill/videodb/index.html"
+    },
+    {
+      "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/vidmoat-editing/",
+      "to": "https://aaskills.tech/skill/vidmoat-editing/",
+      "output_file": "antigravity-awesome-skills/skill/vidmoat-editing/index.html"
+    },
+    {
+      "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/vidnavigator-watch/",
+      "to": "https://aaskills.tech/skill/vidnavigator-watch/",
+      "output_file": "antigravity-awesome-skills/skill/vidnavigator-watch/index.html"
     },
     {
       "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/vietqr-emv-offline/",
@@ -16711,6 +16906,11 @@
       "output_file": "antigravity-awesome-skills/skill/whatsapp-cloud-api/index.html"
     },
     {
+      "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/whisperx-diarized-captions/",
+      "to": "https://aaskills.tech/skill/whisperx-diarized-captions/",
+      "output_file": "antigravity-awesome-skills/skill/whisperx-diarized-captions/index.html"
+    },
+    {
       "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/why-did-this-post-flop/",
       "to": "https://aaskills.tech/skill/why-did-this-post-flop/",
       "output_file": "antigravity-awesome-skills/skill/why-did-this-post-flop/index.html"
@@ -16889,6 +17089,11 @@
       "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/worktable-mcp/",
       "to": "https://aaskills.tech/skill/worktable-mcp/",
       "output_file": "antigravity-awesome-skills/skill/worktable-mcp/index.html"
+    },
+    {
+      "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/wp-acf-to-blocks/",
+      "to": "https://aaskills.tech/skill/wp-acf-to-blocks/",
+      "output_file": "antigravity-awesome-skills/skill/wp-acf-to-blocks/index.html"
     },
     {
       "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/wp-guard/",
