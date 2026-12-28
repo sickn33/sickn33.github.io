@@ -3,13 +3,13 @@
   "source_repository": "https://github.com/sickn33/agentic-awesome-skills",
   "deployment_scope": "separate GitHub Pages user-site subdirectory",
   "not_for_current_project_pages": true,
-  "source_sitemap_sha256": "142e84cbffc71af400df2eac58bca277b1099bb24b22e34fb90ab852bb9ef7fa",
-  "source_skills_index_sha256": "019acf58ed232233c9548fea3a06d9f2ca3e951ee40cd8a885b61724c4a1cb11",
+  "source_sitemap_sha256": "d5e825760cf6faf0bff4a2938b7c11e133de89836c4643f0bc2e84c85b085284",
+  "source_skills_index_sha256": "c00071890d2b625bc352f581191e394eddcd05c489ea010cb1c378bbce7bbc1b",
   "current_base": "https://aaskills.tech/",
   "legacy_base": "https://sickn33.github.io/antigravity-awesome-skills/",
   "source_sitemap_route_count": 188,
-  "current_skill_route_count": 4009,
-  "route_count": 4017,
+  "current_skill_route_count": 4028,
+  "route_count": 4036,
   "legacy_sitemap_route_count": 188,
   "legacy_sitemap_policy": "curated current sitemap routes only",
   "legacy_sitemap": "antigravity-awesome-skills/sitemap.xml",
@@ -309,6 +309,11 @@
       "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/affectui/",
       "to": "https://aaskills.tech/skill/affectui/",
       "output_file": "antigravity-awesome-skills/skill/affectui/index.html"
+    },
+    {
+      "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/affiliate-program-launch/",
+      "to": "https://aaskills.tech/skill/affiliate-program-launch/",
+      "output_file": "antigravity-awesome-skills/skill/affiliate-program-launch/index.html"
     },
     {
       "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/after-effects/",
@@ -1411,6 +1416,11 @@
       "output_file": "antigravity-awesome-skills/skill/applicationinsights-web-ts/index.html"
     },
     {
+      "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/approval-bound-record-change/",
+      "to": "https://aaskills.tech/skill/approval-bound-record-change/",
+      "output_file": "antigravity-awesome-skills/skill/approval-bound-record-change/index.html"
+    },
+    {
       "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/approved-job-receipt/",
       "to": "https://aaskills.tech/skill/approved-job-receipt/",
       "output_file": "antigravity-awesome-skills/skill/approved-job-receipt/index.html"
@@ -1616,6 +1626,11 @@
       "output_file": "antigravity-awesome-skills/skill/atlas-ledger/index.html"
     },
     {
+      "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/ats-hiring-intel/",
+      "to": "https://aaskills.tech/skill/ats-hiring-intel/",
+      "output_file": "antigravity-awesome-skills/skill/ats-hiring-intel/index.html"
+    },
+    {
       "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/ats-job-hunter/",
       "to": "https://aaskills.tech/skill/ats-job-hunter/",
       "output_file": "antigravity-awesome-skills/skill/ats-job-hunter/index.html"
@@ -1699,6 +1714,11 @@
       "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/auto-research/",
       "to": "https://aaskills.tech/skill/auto-research/",
       "output_file": "antigravity-awesome-skills/skill/auto-research/index.html"
+    },
+    {
+      "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/autoclip-mcp-local-clipper/",
+      "to": "https://aaskills.tech/skill/autoclip-mcp-local-clipper/",
+      "output_file": "antigravity-awesome-skills/skill/autoclip-mcp-local-clipper/index.html"
     },
     {
       "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/autom-mcp/",
@@ -4266,6 +4286,11 @@
       "output_file": "antigravity-awesome-skills/skill/citation-management/index.html"
     },
     {
+      "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/citrel-url-to-markdown/",
+      "to": "https://aaskills.tech/skill/citrel-url-to-markdown/",
+      "output_file": "antigravity-awesome-skills/skill/citrel-url-to-markdown/index.html"
+    },
+    {
       "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/city2graph/",
       "to": "https://aaskills.tech/skill/city2graph/",
       "output_file": "antigravity-awesome-skills/skill/city2graph/index.html"
@@ -4324,6 +4349,11 @@
       "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/claude-d3js-skill/",
       "to": "https://aaskills.tech/skill/claude-d3js-skill/",
       "output_file": "antigravity-awesome-skills/skill/claude-d3js-skill/index.html"
+    },
+    {
+      "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/claude-defender/",
+      "to": "https://aaskills.tech/skill/claude-defender/",
+      "output_file": "antigravity-awesome-skills/skill/claude-defender/index.html"
     },
     {
       "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/claude-delegate/",
@@ -5449,6 +5479,11 @@
       "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/cutline-drops/",
       "to": "https://aaskills.tech/skill/cutline-drops/",
       "output_file": "antigravity-awesome-skills/skill/cutline-drops/index.html"
+    },
+    {
+      "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/cv-claim-check/",
+      "to": "https://aaskills.tech/skill/cv-claim-check/",
+      "output_file": "antigravity-awesome-skills/skill/cv-claim-check/index.html"
     },
     {
       "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/cv-generator/",
@@ -6766,6 +6801,11 @@
       "output_file": "antigravity-awesome-skills/skill/email-marketing-bible/index.html"
     },
     {
+      "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/email-receipt-check/",
+      "to": "https://aaskills.tech/skill/email-receipt-check/",
+      "output_file": "antigravity-awesome-skills/skill/email-receipt-check/index.html"
+    },
+    {
       "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/email-security/",
       "to": "https://aaskills.tech/skill/email-security/",
       "output_file": "antigravity-awesome-skills/skill/email-security/index.html"
@@ -7361,6 +7401,11 @@
       "output_file": "antigravity-awesome-skills/skill/ffuf-web-fuzzing/index.html"
     },
     {
+      "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/fieldgrid-web-data/",
+      "to": "https://aaskills.tech/skill/fieldgrid-web-data/",
+      "output_file": "antigravity-awesome-skills/skill/fieldgrid-web-data/index.html"
+    },
+    {
       "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/figma-automation/",
       "to": "https://aaskills.tech/skill/figma-automation/",
       "output_file": "antigravity-awesome-skills/skill/figma-automation/index.html"
@@ -7476,6 +7521,11 @@
       "output_file": "antigravity-awesome-skills/skill/firmware-pentest/index.html"
     },
     {
+      "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/first-report-worker/",
+      "to": "https://aaskills.tech/skill/first-report-worker/",
+      "output_file": "antigravity-awesome-skills/skill/first-report-worker/index.html"
+    },
+    {
       "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/fitness-analyzer/",
       "to": "https://aaskills.tech/skill/fitness-analyzer/",
       "output_file": "antigravity-awesome-skills/skill/fitness-analyzer/index.html"
@@ -7504,6 +7554,11 @@
       "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/fixing-motion-performance/",
       "to": "https://aaskills.tech/skill/fixing-motion-performance/",
       "output_file": "antigravity-awesome-skills/skill/fixing-motion-performance/index.html"
+    },
+    {
+      "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/fixlane-security-mcp/",
+      "to": "https://aaskills.tech/skill/fixlane-security-mcp/",
+      "output_file": "antigravity-awesome-skills/skill/fixlane-security-mcp/index.html"
     },
     {
       "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/flash-compare/",
@@ -10196,6 +10251,11 @@
       "output_file": "antigravity-awesome-skills/skill/jobgpt/index.html"
     },
     {
+      "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/jobrona-mcp/",
+      "to": "https://aaskills.tech/skill/jobrona-mcp/",
+      "output_file": "antigravity-awesome-skills/skill/jobrona-mcp/index.html"
+    },
+    {
       "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/jobs-to-be-done-analyst/",
       "to": "https://aaskills.tech/skill/jobs-to-be-done-analyst/",
       "output_file": "antigravity-awesome-skills/skill/jobs-to-be-done-analyst/index.html"
@@ -11759,6 +11819,11 @@
       "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/mcp-dependency-drift-audit/",
       "to": "https://aaskills.tech/skill/mcp-dependency-drift-audit/",
       "output_file": "antigravity-awesome-skills/skill/mcp-dependency-drift-audit/index.html"
+    },
+    {
+      "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/mcp-doctor/",
+      "to": "https://aaskills.tech/skill/mcp-doctor/",
+      "output_file": "antigravity-awesome-skills/skill/mcp-doctor/index.html"
     },
     {
       "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/mcp-ledger-blitz/",
@@ -15736,6 +15801,11 @@
       "output_file": "antigravity-awesome-skills/skill/saas-security-posture/index.html"
     },
     {
+      "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/saas-stack-detector/",
+      "to": "https://aaskills.tech/skill/saas-stack-detector/",
+      "output_file": "antigravity-awesome-skills/skill/saas-stack-detector/index.html"
+    },
+    {
       "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/saascity-launch-audit/",
       "to": "https://aaskills.tech/skill/saascity-launch-audit/",
       "output_file": "antigravity-awesome-skills/skill/saascity-launch-audit/index.html"
@@ -17006,6 +17076,11 @@
       "output_file": "antigravity-awesome-skills/skill/spec-driven-loop/index.html"
     },
     {
+      "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/spec-steward/",
+      "to": "https://aaskills.tech/skill/spec-steward/",
+      "output_file": "antigravity-awesome-skills/skill/spec-steward/index.html"
+    },
+    {
       "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/spec-to-code-compliance/",
       "to": "https://aaskills.tech/skill/spec-to-code-compliance/",
       "output_file": "antigravity-awesome-skills/skill/spec-to-code-compliance/index.html"
@@ -17429,6 +17504,11 @@
       "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/svg-animation/",
       "to": "https://aaskills.tech/skill/svg-animation/",
       "output_file": "antigravity-awesome-skills/skill/svg-animation/index.html"
+    },
+    {
+      "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/swarm-it/",
+      "to": "https://aaskills.tech/skill/swarm-it/",
+      "output_file": "antigravity-awesome-skills/skill/swarm-it/index.html"
     },
     {
       "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/swift-concurrency-expert/",
@@ -18816,6 +18896,11 @@
       "output_file": "antigravity-awesome-skills/skill/us-import-supplier-research/index.html"
     },
     {
+      "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/us-llc-5472-compliance/",
+      "to": "https://aaskills.tech/skill/us-llc-5472-compliance/",
+      "output_file": "antigravity-awesome-skills/skill/us-llc-5472-compliance/index.html"
+    },
+    {
       "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/us-property-data/",
       "to": "https://aaskills.tech/skill/us-property-data/",
       "output_file": "antigravity-awesome-skills/skill/us-property-data/index.html"
@@ -19541,6 +19626,11 @@
       "output_file": "antigravity-awesome-skills/skill/whiteboard-animation/index.html"
     },
     {
+      "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/who-pays-agents/",
+      "to": "https://aaskills.tech/skill/who-pays-agents/",
+      "output_file": "antigravity-awesome-skills/skill/who-pays-agents/index.html"
+    },
+    {
       "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/why-did-this-post-flop/",
       "to": "https://aaskills.tech/skill/why-did-this-post-flop/",
       "output_file": "antigravity-awesome-skills/skill/why-did-this-post-flop/index.html"
@@ -19934,6 +20024,11 @@
       "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/yes-md/",
       "to": "https://aaskills.tech/skill/yes-md/",
       "output_file": "antigravity-awesome-skills/skill/yes-md/index.html"
+    },
+    {
+      "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/ygift-mcp/",
+      "to": "https://aaskills.tech/skill/ygift-mcp/",
+      "output_file": "antigravity-awesome-skills/skill/ygift-mcp/index.html"
     },
     {
       "from": "https://sickn33.github.io/antigravity-awesome-skills/skill/yield-intelligence/",
